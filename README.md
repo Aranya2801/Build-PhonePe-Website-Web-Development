@@ -1,5 +1,7 @@
 # PhonePe Web Clone
 
+[![Live demo](https://img.shields.io/badge/demo-live-5f259f)](https://aranya2801.github.io/Build-PhonePe-Website-Web-Development/)
+
 A front-end study of the PhonePe landing page, built with plain HTML, CSS and JavaScript (no frameworks, no build step).
 
 It started as a Bootstrap layout exercise and grew into something a bit more useful. The two parts I spent most time on are:
@@ -7,7 +9,7 @@ It started as a Bootstrap layout exercise and grew into something a bit more use
 - **A UPI QR generator** that builds a `upi://pay` link and turns it into a QR code using an encoder I wrote from the QR spec (`js/qr.js`). Nothing is sent to a server or a QR API.
 - **SIP, EMI and FD calculators** with a step-up option, an inflation toggle, a growth chart and a year-wise table. The maths lives in `js/finance.js` and is unit tested.
 
-Live: https://aranya2801.github.io/Build-PhonePe-Website-Web-Development/
+**Live demo:** [aranya2801.github.io/Build-PhonePe-Website-Web-Development](https://aranya2801.github.io/Build-PhonePe-Website-Web-Development/)
 
 > This is an unofficial study project. It is not affiliated with PhonePe and no real payment happens on the page.
 
